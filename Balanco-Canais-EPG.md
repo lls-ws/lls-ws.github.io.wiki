@@ -1,35 +1,33 @@
-# 📈 Balanço Final da Lista (`LLS_TV.m3u`)
+**⚙️ Manutenção** [Painel de Controle](https://github.com/lls-ws/lls-ws.github.io/tree/main/iptv/README.md#painel)
 
-### 🔗 Links Rápidos do Repositório EPG
-* **Canais EPG XML:** [channels.xml](https://github.com)
-* **Log de Atualização:** [update-epg.log](https://github.com)
-* **Workflow GitHub Action:** [update-epg.yml](https://github.com)
-* **Guia XMLTV Final:** [guide.xml](https://github.com)
+| Categoria | Arquivo | Categoria | Arquivo |
+| :--- | :--- | :--- | :--- |
+| **Canais EPG XML** | [channels.xml](https://github.com/lls-ws/epg/blob/master/lls/channels.xml) | **Log EPG** | [update-epg.log](https://github.com/lls-ws/epg/blob/master/lls/update-epg.log) |
+| **GitHub Action** | [update-epg.yml](https://github.com/lls-ws/epg/blob/master/.github/workflows/update-epg.yml) | **Guia XMLTV** | [guide.xml](https://github.com/lls-ws/epg/blob/master/guide.xml) |
 
----
-
-### 📊 Resumo Quantitativo
+# Balanço Final da Lista (LLS_TV.m3u)
 
 | Descrição | Total |
-| :--- | --: |
+| :-- | --: |
 | **Total de canais:** | **57** canais |
 | **Total com EPG** | **42** canais |
 | **Total sem EPG** | **15** canais |
 
-**Distribuição por Categoria:**
+---
+#### Nota:
 * **46 canais de Filmes**
 * **11 canais de Séries**
-
 ---
 
-### ⚠️ Lista dos 15 Canais sem EPG
+## Lista dos 15 Canais sem EPG
 
-#### LG (3 canais)
+
+### LG (3 canais)
 * `900` Dark Matter
 * `940` Sony One Cinema
 * `161` Sony One Emoções
 
-#### Movieark (10 canais)
+### Movieark (10 canais)
 * Ação Total
 * Booh!
 * Cine Familia
@@ -41,8 +39,8 @@
 * Filmelier Vida Real
 * Medo
 
-#### Redeitv (1 canal)
+### Redeitv (1 canal)
 * Top Mix
 
-#### SamsungTVPlus (1 canal)
+### SamsungTVPlus (1 canal)
 * `2670` Adrenalina Pura Halloween
